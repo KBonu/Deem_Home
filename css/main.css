@@ -1,0 +1,656 @@
+html{
+    box-sizing: border-box;
+}
+
+*, *::after *::before{
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+ 
+html, body{
+    height: 100%;
+}
+
+ul{
+    list-style-type: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.Wropper {
+    min-height: 100%; 
+    display: flex;
+    flex-direction: column;
+    
+}
+.conteiner {
+max-width: 1920px;
+margin: 0 auto;
+
+padding-top: 18px;
+padding: 0 20px;
+
+}
+
+.header {
+    position: fixed;       /* ✅ Фиксированное положение */
+    top: 0;                /* ✅ Самый верх экрана */
+    left: 0;               /* ✅ Слева */
+    right: 0;              /* ✅ Справа (на всю ширину) */
+    z-index: 9;         /* ✅ Поверх ВСЕГО контента */
+
+}
+
+.body {
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  font-weight: 400;
+
+}
+
+.menu {
+    padding: 0 95px;
+    padding-top: 37px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.Logo{
+
+}
+
+.menu_link {
+    display: flex;
+    gap: 50px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.main {
+    flex: 1;  
+   
+    margin-top: 0 !important;
+}
+
+.footer {  
+color: #FFFFFF;
+}
+.container_footer {
+    background-color: #5B3B35;
+    padding: 0 95px;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer_menu {
+    display: flex;
+  
+}
+.ffooter_menu {
+  padding-left: 205px;
+}
+.footer_manu-title {
+color: #FFC278;
+margin-left: 80px; 
+margin-bottom: 20px;
+font-size: 32px;
+font-weight: 400px;
+
+}
+.footer_manu-link {
+margin-bottom: 10px;
+font-size: 24px;
+font-weight: 400px;
+}
+
+.footer_nav {
+    background-color: #5B3B35;
+    padding: 0 95px;
+    display: flex;
+    justify-content: space-between;
+    min-width: 205px;
+}
+.footer__nav-v {
+    display: flex;
+    gap: 205px;
+}
+.footer__nav-d {
+    display: flex;
+    gap: 15px;
+}
+.main {
+    flex-grow: 1;
+}
+
+.top {
+     position: absolute;
+    z-index: 5; 
+    padding: 0 95px;
+ padding-top: 177px;
+}
+.title {
+    margin-top: 28px;
+    font-size: 60px;
+    font-weight: 900;
+    max-width: 720px;
+    line-height: 80px;
+    color: #FF7F06
+
+}
+
+.tatil-comemt { 
+    margin-top: 30px;
+    font-size: 27px;
+    font-weight: 400;
+    max-width: 507px;
+    line-height: 35px;
+    color: #FFFFFF
+}
+
+.top__Link {
+     display: inline-block; /* Важно для корректного применения padding и margin */
+  background-color: #FF7F06; /* Твой цвет */
+  color: #fff; /* Цвет текста (можно изменить) */
+  padding: 21px 21px; /* Пример вертикальных и горизонтальных отступов внутри кнопки. Регулируй по своему вкусу. */
+  border: none; /* Убираем стандартную границу кнопки, если она есть */
+  border-radius: 60px; /* Это делает кнопку овальной */
+  font-size: 24px; /* Пример размера шрифта */
+  font-weight: bold; /* Пример жирности шрифта */
+  cursor: pointer; /* Показывает, что это кликабельный элемент */
+  transition: background-color 0.3s ease; /* Плавный переход цвета при наведении */
+
+  margin-top: 30px;        /* Размещаем по вертикали */
+  margin-left: 147px;
+  
+}
+
+/* Стиль при наведении (опционально) */
+.top__Link:hover {
+  background-color: #673706; /* Более темный оттенок при наведении */
+
+}
+
+.swiper-slide  {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    overflow: auto; /* Оставляем */
+}
+
+.decor-container {
+    position: absolute;
+ 
+}
+.Z1 {
+    position: absolute;
+    z-index: 6;
+    top: 900px;
+}
+.Z2 {
+    position: absolute;
+    z-index: 6;
+    top: 927px;
+    left: 207px;
+}
+.Z3 {
+    position: absolute;
+    z-index: 6;
+    top: 927px;
+    left: 500px;
+}
+.Z4 {
+    position: absolute;
+    z-index: 8;
+    top: 950px;
+}
+
+.Z5 {
+    position: absolute;
+    z-index: 8;
+    top: 970px;
+    left: 297px;
+}
+
+.Z6 {
+    position: absolute;
+    z-index: 8;
+    top: 956px;
+    left: 554px;
+}
+
+.Z7 {
+    position: absolute;
+    z-index: 8;
+    top: 948px;
+    left: 676px;
+}
+
+
+.A {
+    position: absolute;
+    z-index: 7;
+    top: 690px;
+    left: 90px;
+}
+
+.A1 {
+    position: absolute;
+    z-index: 7;
+    top: 690px;
+    left: 361px;
+}
+
+
+
+.abaut{
+display: flex;
+justify-content: space-between;
+background-color: #5E4440;
+color: #fff;
+}
+.decor-container2 {
+    position: relative;
+   transform: scaleX(-1); /* Горизонтальное зеркало */
+   
+}
+ 
+
+.Z11 {
+    position: absolute;
+    z-index: 6;
+    top: 900px;
+  
+   
+}
+.Z22 {
+    position: absolute;
+    z-index: 6;
+    top: 927px;
+    left: 207px;
+}
+.Z33 {
+    position: absolute;
+    z-index: 6;
+    top: 927px;
+    left: 500px;
+}
+.Z44 {
+    position: absolute;
+    z-index: 8;
+    top: 950px;
+}
+.Z44 img {
+    width: 374px;
+    height: 135px;
+}
+.Z55 {
+    position: absolute;
+    z-index: 8;
+    top: 970px;
+    left: 297px;
+}
+.Z55 img {
+    width: 310px;
+    height: 97px;
+}
+.Z66 {
+    position: absolute;
+    z-index: 8;
+    top: 956px;
+    left: 554px;
+}
+.Z66 img {
+    width: 274px;
+    height: 87px;
+}
+.Z77 {
+    position: absolute;
+    z-index: 8;
+    top: 948px;
+    left: 676px;
+}
+.Z77 img {
+    width: 264px;
+    height: 82px;
+}
+
+.A0 {
+    position: absolute;
+    z-index: 7;
+    top: 690px;
+    left: 90px;
+}
+
+.A11 {
+    position: absolute;
+    z-index: 7;
+    top: 690px;
+    left: 361px;
+}
+
+
+.I-slayd {
+     padding-top: 135px;
+     
+} 
+
+
+.Too-abaut {
+font-size: 36px;
+padding-top: 101px;
+display: inline-block;
+margin-left: 393px;
+padding-right: 154px;
+line-height: 40px;
+text-align: left;
+
+}
+.img-abaut {
+padding-bottom: 35px;
+ margin-left: 21px;
+max-width: 1060px;
+}
+
+.abaut-ve{
+    padding: 0 95px;
+    color: #FF7F06;
+    font-size: 64px;
+    font-weight: 700;
+    margin-left: 195px;
+    line-height: 150px;
+   
+
+}
+.abaut_me {
+    padding-right: 95px;
+    font-size: 24px;
+    text-align: justify;
+    font-weight: 300;
+     line-height: 40px;
+
+}
+
+.uslugi {
+    max-height: 970px;
+    display: flex;
+  justify-content: space-between;
+  background-color: #93655E
+ 
+}
+
+.decor-container3 {
+    position: absolute;
+    display: flex;
+}
+.O  {
+    position: absolute;
+   
+    top: 809px;
+}
+.O1  {
+    position: absolute;
+    
+    top: 779px;
+    left: 229px;
+}
+.O2  {
+    position: absolute;
+   
+    top: 779px;
+    left: 540px;
+}
+.O3  {
+    position: absolute;
+   
+    top: 815px;
+    left: 779px;
+}
+.O4  {
+    position: absolute;
+    
+    top: 794px;
+    left: 1037px;
+}
+.O5  {
+    position: absolute;
+    top: 893px;
+    left: 1202px;
+}
+.O6  {
+    position: absolute;
+    top: 811px;
+    left: 1300px;
+}
+.O7  {
+    position: absolute;
+    top: 893px;
+    left: 1474px;
+}
+.O8  {
+    position: absolute;
+    top: 811px;
+    left: 1600px;
+}
+.O9  {
+    position: absolute;
+    top: 853px;
+    left: 1694px;
+}
+.O10  {
+  position: absolute;
+  z-index: 0;
+  top: 904px;
+    left: 427px;
+}
+
+.uslugi-R{
+    font-size: 48px;
+    font-weight: 500;
+    color: #ff8c39;
+padding-top: 284px;
+padding-left: 359px;
+}
+
+.img-abaut0{
+    padding-left: 112px;
+    padding-bottom: 187px;
+    max-width: 648px;
+}
+.img-abautV{
+    padding-top: 235px;
+    padding-bottom: 36px;
+}
+.img-abautN {
+    padding-bottom: 207px;
+}
+.uslugi-SlsydP {
+    padding-left: 199px;
+    padding-right: 235px;
+}
+.uslugi-SlsydL {
+    padding-left: 73px;
+}
+.vork { 
+    max-height: 970px;
+    background-color: #A27871;
+    
+}
+
+.work-title {
+    z-index: 30;
+    font-size: 60px;
+    font-weight: 700;
+    color: #FF7F06
+    
+}
+.work-title {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding-top: 149px; 
+    padding-bottom: 111px
+    
+    }
+
+
+.me-work{
+      
+    margin: 0;
+display: flex;
+align-items: flex-start;
+justify-content: center;
+gap: 150px;
+padding-bottom: 76px;
+ z-index: 3;
+}
+
+.decor-container4 {
+    position: absolute;
+     z-index: 0;
+   display: flex;
+}
+
+.O11  {
+  position: absolute;
+  top: 81px;
+    left: 322px;
+}
+.O12  {
+  position: relative;
+  z-index: 1;
+  top: 164px;
+    left: 54px;
+}
+.O13  {
+  position: absolute;
+  
+  top: 370px;
+    left: 1693px;
+}
+.O14  {
+  position: absolute;
+  top: 439px;
+    left: 1163px;
+}
+.O15  {
+  position: absolute;
+
+  top: 168px;
+    left: 1600px;
+}
+
+.hero-section {
+    /* Задаем фон для всей секции */
+    background-image: url('../img/31slayd.png'); /* Ваша картинка дома */                                                                 
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-top: 300px;
+    padding-right: 90px;
+    padding-bottom: 130px;
+    overflow: hidden; /* Оставляем */
+}
+
+/* Если в .main есть другой контент, он будет идти ниже */
+.other-content-section {
+    padding: 50px 95px; /* Пример отступов */
+    background-color: #f0f0f0; /* Другой фон, чтобы видеть разделение */
+}
+.hero-content {
+    /* Если нужен прозрачный фон или его отсутствие, здесь ничего не ставим */
+    /* Или можно задать ширину */
+    max-width: 687px; /* Примерная ширина блока с формой */
+    width: 100%; /* Чтобы он растягивался */
+}
+
+/* Сам блок с формой (оранжевый фон) */
+.form-container {
+    background-color: rgba(121, 72, 12, 0.8); /* Пример с прозрачностью */
+    padding: 40px 50px; /* Внутренние отступы */
+    border-radius: 15px; /* Скругление углов */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Тень */
+}
+
+.form-title {
+    font-size: 48px; /* Пример размера заголовка */
+    font-weight: 900;
+    line-height: 45px;
+    color: #FFC278; /* Тот самый оранжевый */
+    margin-bottom: 15px;
+}
+
+.form-text {
+    font-size: 28px; /* Пример размера текста */
+    font-weight: 400;
+    line-height: 28px;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+}
+
+/* Стили для полей ввода и кнопки */
+.application-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Отступ между элементами формы */
+}
+
+.input-wrapper {
+    position: relative; /* Для позиционирования префикса телефона */
+}
+
+.input-wrapper input {
+    width: 80%; /* Поля ввода занимают всю ширину контейнера */
+    padding: 15px 20px;
+    font-size: 24px; /* Размер шрифта в полях */
+    border: 2px solid #EDA248; /* Цвет рамки */
+    border-radius: 30px; /* Скругленные углы полей */
+    background-color: transparent; /* Прозрачный фон */
+    color: #ffffff; /* Цвет текста */
+    outline: none; /* Убираем рамку при фокусе */
+}
+
+.input-wrapper input::placeholder {
+    color: rgba(255, 255, 255, 0.7); /* Полупрозрачный плейсхолдер */
+}
+
+.phone-input .phone-prefix {
+    position: absolute;
+    left: 20px; /* Отступ префикса слева */
+    top: 50%;
+    transform: translateY(-50%); /* Центрирование по вертикали */
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    pointer-events: none; /* Чтобы префикс не мешал вводу */
+    z-index: 1; /* Убедиться, что он поверх поля ввода */
+}
+
+.phone-input input {
+    padding-left: 100px; /* Добавляем отступ слева, чтобы не перекрывать префикс */
+}
+
+
+.submit-button {
+    background-color: #FFC278; /* Тот самый оранжевый */
+    color: #000000;
+    padding: 21px 21px; /* Пример отступов */
+    border: none;
+    border-radius: 60px; /* Овальная форма */
+    font-size: 24px; /* Размер шрифта */
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px; /* Отступ от полей ввода */
+    margin-left: 180px;
+}
+
+.submit-button:hover {
+    background-color: #e0760b; /* Темнее при наведении */
+}
+
